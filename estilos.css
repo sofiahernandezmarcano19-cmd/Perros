@@ -1,0 +1,20 @@
+body{
+  background-color:red;
+  
+  display:flex;
+  Justify-content:center;
+  aling-items: center;
+  height:100uh;
+  margin:o;
+ }
+.tarjeta{
+  background-color:pink;
+  width:200px;
+  padding:65px;
+  border-radius:60px;
+  text-align:center;
+}
+img{
+  width:200px;
+  height:200px;
+
